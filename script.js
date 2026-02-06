@@ -14,7 +14,7 @@ function getCityWeather() {
 async function fetchWeather(city) {
     const loader = document.getElementById("loader");
     loader.classList.remove("d-none");
-    const API = `http://api.weatherapi.com/v1//forecast.json?key=7753e85e444d4eefad4185448260502&q=${city}&days=3&aqi=yes`;
+    const API = `https://api.weatherapi.com/v1//forecast.json?key=7753e85e444d4eefad4185448260502&q=${city}&days=3&aqi=yes`;
     
     try {
         const res = await fetch(API);
